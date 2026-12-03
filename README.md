@@ -212,14 +212,12 @@ pneumonia-detection-cnn/
 ## Author
 
 **Your Name**
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [your-profile](https://linkedin.com/in/your-profile)
+- GitHub: https://linkedin.com/in/bhavana-p-dev
+- LinkedIn: https://github.com/Bhavana-p-tech
 
 ## Acknowledgements
 
 - Dataset by [Paul Mooney](https://www.kaggle.com/paultimothymooney) on Kaggle
 - Original data: Kermany et al., *Labeled Optical Coherence Tomography (OCT) and Chest X-Ray Images for Classification*, Mendeley Data
 
-## License
 
-This project is licensed under the MIT License. Add a `LICENSE` file if you choose this.
