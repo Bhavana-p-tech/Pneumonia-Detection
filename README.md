@@ -1,9 +1,8 @@
-# 🫁 Pneumonia Detection from Chest X-Ray Images using CNN
+# Pneumonia Detection from Chest X-Ray Images using CNN
 
 A Convolutional Neural Network (CNN) built with TensorFlow/Keras that classifies chest X-ray images as **Normal** or **Pneumonia**.
 
-> ⚠️ **Disclaimer:** This project is for educational purposes only. It is **not** a medical device and must not be used for real diagnosis or clinical decisions.
-
+> 
 ---
 
 ## 📌 Table of Contents
